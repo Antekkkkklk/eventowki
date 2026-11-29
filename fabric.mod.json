@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "eventowki",
+	"version": "${version}",
+	"name": "Eventowki",
+	"description": "Klawisz ` otwiera menu, w ktorym zamieniasz przedmiot z reki na eventowke (wlasna tekstura + nazwa widoczna dla wszystkich).",
+	"authors": [],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"pl.eventowki.EventowkiMod"
+		],
+		"client": [
+			"pl.eventowki.client.EventowkiClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
